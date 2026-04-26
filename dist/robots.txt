@@ -1,0 +1,18 @@
+User-Agent: *
+Allow: /
+Allow: /news
+Allow: /books
+Allow: /pricing
+Disallow: /articles
+Disallow: /history
+Disallow: /checkout
+Disallow: /home
+Disallow: /login
+Disallow: /reader
+Disallow: /register
+Disallow: /subscription
+Disallow: /user
+Disallow: /wordlist
+
+Host: https://englishreader.org
+Sitemap: https://englishreader.org/sitemap.xml

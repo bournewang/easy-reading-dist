@@ -1,0 +1,1 @@
+self.__SSG_MANIFEST=new Set(["\u002Fbooks-reader\u002F[level]\u002F[slug]\u002F[chapter]","\u002Fbooks\u002F[level]","\u002Fielts-reader\u002F[year]\u002F[month]\u002F[test]\u002F[passage]","\u002Fnews-reader\u002F[category]\u002F[slug]"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()
